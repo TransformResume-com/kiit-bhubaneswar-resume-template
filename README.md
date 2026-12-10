@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/kiit-bhubaneswar-resume-template?ref=github)
 
-![KIIT Bhubaneswar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-1304-722b-9747-f7ac5a3f33cb/1796801444628.webp)
+![KIIT Bhubaneswar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-1304-722b-9747-f7ac5a3f33cb/1796801444628.webp)
 
 [Download the sample PDF](kiit-bhubaneswar-resume-template.pdf)
 
